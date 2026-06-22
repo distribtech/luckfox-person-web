@@ -1,0 +1,10 @@
+# CMake build directory
+build_detector/
+
+# Native (host) build output
+out/native/
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
